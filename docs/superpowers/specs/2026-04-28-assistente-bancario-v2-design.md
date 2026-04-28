@@ -3,7 +3,7 @@
 **Data:** 2026-04-28
 **Autor:** dev@iodo.digital + Claude
 **Status:** Aprovado para implementação
-**Projeto destino:** `/home/guilhermedev/Documentos/IODO PROJETOS/Assistente_Bancario_V2/`
+**Projeto destino:** `/mnt/dados/Documentos/Assistente_Bancario/v2/` (subpasta do repo atual)
 **Pacote Python:** `assistente_bancario_v2`
 
 ---
